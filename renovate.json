@@ -1,0 +1,22 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:recommended",
+    "security:minimumReleaseAgeNpm"
+  ],
+  "forkProcessing": "enabled",
+  "timezone": "America/Phoenix",
+  "schedule": ["before 6am on sunday"],
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": ["before 6am on sunday"]
+  },
+  "packageRules": [
+    {
+      "description": "One weekly PR for minor, patch and digest updates; majors stay separate",
+      "matchUpdateTypes": ["minor", "patch", "digest", "pin", "pinDigest"],
+      "groupName": "non-major updates"
+    }
+  ],
+  "automerge": false
+}

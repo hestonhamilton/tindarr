@@ -36,7 +36,7 @@ This project is structured as a monorepo using npm workspaces.
 
 #### Prerequisites
 
--   [Node.js](https://nodejs.org/) 18+ and npm 9+ (ships with Node)
+-   [Node.js](https://nodejs.org/) 24 and npm 11+ (ships with Node)
 -   [Docker](https://www.docker.com/products/docker-desktop) & [Docker Compose](https://docs.docker.com/compose/install/) if you prefer containerized development
 
 #### Installation
