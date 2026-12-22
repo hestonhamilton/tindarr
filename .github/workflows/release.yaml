@@ -11,7 +11,6 @@ on:
         required: true
 
 env:
-  NODE_VERSION: "22"
   DOCKER_IMAGE: hestonhamilton/tindarr
 
 jobs:
@@ -63,7 +62,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: ${{ env.NODE_VERSION }}
+          node-version: '24'
           cache: npm
 
       - name: Install dependencies
